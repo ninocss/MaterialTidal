@@ -209,7 +209,7 @@ For every release, the workflow:
 2. Packages `dist/MaterialTidal-patches-<version>.mpp` and generates `dist/SHA256SUMS.txt`.
 3. Builds release notes from `inputs.release_notes`, the matching `## [<version>]` section in [`CHANGELOG.md`](CHANGELOG.md), or GitHub's auto-generated release notes API.
 4. Publishes the GitHub Release with the `.mpp` bundle and `SHA256SUMS.txt` attached.
-5. Updates [`patches-bundle.json`](patches-bundle.json) (and `gradle.properties` if needed) on `main` for stable releases so Morphe Manager detects the update automatically.
+5. Updates [`patches-bundle.json`](patches-bundle.json) and [`patches-list.json`](patches-list.json) (plus `gradle.properties` if needed) on `main` for stable releases so Morphe Manager detects the update automatically.
 
 ---
 

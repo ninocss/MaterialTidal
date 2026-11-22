@@ -7,6 +7,7 @@ on:
     paths-ignore:
       - '**.md'
       - 'patches-bundle.json'
+      - 'patches-list.json'
       - 'LICENSE'
       - 'docs/**'
   pull_request:
@@ -53,9 +54,13 @@ jobs:
         run: |
           set -euo pipefail
           chmod +x gradlew
-          ./gradlew :patches:buildAndroid :patches:verifyLinnProtocol copyMppToDist --no-daemon --stacktrace
+          ./gradlew :patches:buildAndroid :patches:verifyLinnProtocol :patches:generatePatchesList copyMppToDist --no-daemon --stacktrace
           if ! compgen -G "dist/MaterialTidal-patches-*.mpp" > /dev/null; then
             echo "::error::No dist/MaterialTidal-patches-*.mpp artifact was generated."
+            exit 1
+          fi
+          if [ ! -s "patches-list.json" ]; then
+            echo "::error::Generated patches-list.json is missing or empty."
             exit 1
           fi
           ls -lh dist/

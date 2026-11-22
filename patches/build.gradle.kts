@@ -14,6 +14,23 @@ patches {
 
 dependencies {
     testImplementation(libs.kotlinx.coroutines.core)
+    testImplementation(libs.gson)
+}
+
+tasks.register<JavaExec>("generatePatchesList") {
+    group = "distribution"
+    description = "Generates root patches-list.json from the compiled .mpp patch bundle"
+    dependsOn("buildAndroid", "testClasses")
+
+    classpath = sourceSets["test"].runtimeClasspath
+    mainClass.set("dev.materialtidal.util.PatchListGeneratorKt")
+
+    val jarTask = tasks.named<org.gradle.jvm.tasks.Jar>("jar")
+    args(
+        jarTask.get().archiveFile.get().asFile.absolutePath,
+        rootProject.file("patches-list.json").absolutePath,
+        project.version.toString(),
+    )
 }
 
 tasks.register<JavaExec>("verifyPatchTidal") {
