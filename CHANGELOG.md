@@ -2,15 +2,29 @@
 
 All notable changes to **MaterialTidal** are documented in this file.
 
-## [0.3.0]
+## [0.4.0]
 
 ### Added
+- **TIDAL `v2.222.0` target support:**
+  - Updated patch compatibility targets across all MaterialTidal patches to **TIDAL `v2.222.0`** (`com.aspiro.tidal`).
 - **Dual-preset Material 3 Expressive Homepage redesign (`ExpressiveHomePatch`, `ExpressiveHomeBridge`, `MaterialYouColorEngine`):**
   - Added selectable **Expressive** *(PixelPlayer-inspired, default)* and **Clean M3** *(Rhythm/Metrolist-inspired)* Homepage style presets plus granular controls (`homeStylePreset`, `homeHeaderStyle`, `homeAmbientGlow`, `homeArtistShape`) in both Morphe options and `Settings → MaterialTidal → Home` (54 total patch options).
   - Added localized time-of-day header greetings (`Good morning` / `Guten Morgen`, etc.), circular/squircle tonal AppBar action pills with subtle borders, seamless unscrolled-to-scrolled TopAppBar surface transitions, and a vertical Monet **Ambient Top Glow** wash (automatically disabled in AMOLED pure black).
   - Added morphing Vibe chips (`12dp`/`16dp` squircle → `24dp` stadium pill with outline), subtle Shortcut card borders, Filled Tonal Pill `"View all"` section buttons, `primaryContainer`/tonal Quick-Play FABs with contrast-matched play icons, Hero Mix card dimensions (`248×332dp` Expressive / `236×324dp` Clean) with `26dp`/`22dp` corners, Monet-tinted `VerticalListCard` surfaces (replacing hardcoded `Color.Black`), and configurable Artist artwork shapes (`Organic` pebble, `Squircle`, `Circle + Monet ring`, `Plain circle`).
+- **Liquid chromatic cover transitions (`CoverLiquidTransitionRenderer`, `ExpressivePlayerView`):**
+  - Added an AGSL `RuntimeShader` liquid chromatic glass wave sweep transition between outgoing and incoming album covers on Android 13+ (API 33+), with directional skip awareness (`Next` / `Previous`) and a Canvas clip + gradient ribbon fallback on API 32.
+- **Expressive morphing mini-player cover shapes (`ExpressiveCoverShapes`, `ExpressiveMiniPlayerView`):**
+  - Added a Material 3 Expressive standby shape library (`Squircle`, `4-Clover`, `6-Cookie`, `Puffy Diamond`, `8-Cookie`, `Soft Burst`, and resting `Circle` when paused) with zero-allocation Catmull-Rom cubic Bezier morphing.
+
+### Improved
+- **Interactive mini-player expansion & UI polish (`ExpressiveMiniPlayerExpandOverlayView`, `ExpressivePlayerView`, `ExpressivePlayQueueController`, `ExpressiveAlbumHeaderController`, `ExpressivePlaylistController`, `PatchSettingsBottomSheet`):**
+  - Refined interactive mini-player-to-full-player expansion transitions, album/playlist/queue controller styling, Monet color engine harmonization, and in-app `Settings → MaterialTidal` options.
+
+## [0.3.0]
+
+### Added
 - **In-app patch settings (`PatchSettingsPatch`):**
-  - Clean Instagram-style full-screen **`MaterialTidal`** settings menu inside TIDAL's main Settings screen (`Settings → MaterialTidal`) with Quick Controls, organized category sub-pages for all 54 patch options, custom 24dp vector icons, flat grouped cards, spring-animated M3 switches, connected segmented buttons, thick-track sliders, per-page or full reset, and smart Reload UI / Restart prompts.
+  - Clean Instagram-style full-screen **`MaterialTidal`** settings menu inside TIDAL's main Settings screen (`Settings → MaterialTidal`) with Quick Controls, organized category sub-pages for all 50 patch options, custom 24dp vector icons, flat grouped cards, spring-animated M3 switches, connected segmented buttons, thick-track sliders, per-page or full reset, and smart Reload UI / Restart prompts.
 - **Seamless track transitions (`CrossfadePlaybackPatch`):**
   - Dual-player Crossfade playback with configurable duration (`0–12 s`), 4 audio fade curves (`Equal Power`, `Smooth S-Curve`, `Soft Dip`, `DJ Blend`), adjustable blend intensity (`0–100%`), optional gapless-album preservation, live curve visualizer, and clean full-screen **Crossfade** menu in Settings and Now Playing.
 - **Song waveform seekbar (`WaveformSeekbarPatch`):**
