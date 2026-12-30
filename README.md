@@ -42,7 +42,7 @@ MaterialTidal is an open-source collection of **22 Morphe patches** for the Andr
 
 - **Material You & M3 Expressive** — Wallpaper Monet colors with Expressive / Vibrant / Subtle palettes, pure-black AMOLED mode, automatic Light & Dark themes, rounder M3 shapes, frosted-glass blur, shape-morphing loading indicators, and a theme-aware Monet splash screen.
 - **Every screen redesigned** — Floating split-pill navigation dock & swipeable mini-player, full player with cover blur and tablet two-pane layout, expressive homepage presets, playlist/album/artist/library pages, search & explore, bottom sheets, menus, dialogs, and four scalable M3 homescreen widgets.
-- **Typography** — Replace TIDAL's bundled font with your system font, Roboto, Serif, Monospace, or any custom `.ttf`/`.otf` file while optionally preserving monospace for timers and technical labels.
+- **Typography** — Ships with **Google Sans Rounded** (variable font) as the default, or switch to your system font, Roboto, Serif, Monospace, or any custom `.ttf`/`.otf` file while optionally preserving monospace for timers and technical labels.
 - **Audio & playback** — Animated song waveform seekbar, word-by-word karaoke lyrics, dual-player Crossfade (classic) and optional Smart DJ (AutoMix) with Bass-Swap/filter/Echo-Out DSP, BPM/Key sync, and vocal stem blending.
 - **Jam Sessions** — Listen together in real time: zero-install browser guests via QR code or link, plus App-to-App shared queues over Wi-Fi discovery or an optional self-hostable WebSocket relay.
 - **Scrobbling** — Built-in Last.fm & ListenBrainz support with Now Playing updates, configurable thresholds, custom ListenBrainz servers, and an offline retry queue.

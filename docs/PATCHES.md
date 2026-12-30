@@ -51,9 +51,9 @@ Adds a Material You Light Mode and automatically switches TIDAL between Light an
 - `themeMode` (*App theme mode*, default: `"system"`) — `Follow System (Recommended)` (`system`), `Light Mode` (`light`), or `Dark Mode` (`dark`).
 
 ### 3. Custom & system fonts
-Replaces TIDAL's bundled font across Compose and Android Views while optionally keeping monospace styling for timers, technical specs, and code-style labels.
+Replaces TIDAL's bundled font across Compose and Android Views while optionally keeping monospace styling for timers, technical specs, and code-style labels. Bundles **Google Sans Rounded** (variable `.ttf`, SIL OFL 1.1) as the default font.
 
-- `fontFamily` (*Font family*, default: `"system"`) — `System default` (`system`), `Sans-Serif (Roboto)` (`sans_serif`), `Serif` (`serif`), `Monospace` (`monospace`), `Custom font file (.ttf/.otf)` (`custom`), or `TIDAL original (Nationale)` (`tidal`).
+- `fontFamily` (*Font family*, default: `"google_sans_rounded"`) — `Google Sans Rounded` (`google_sans_rounded`), `System default` (`system`), `Sans-Serif (Roboto)` (`sans_serif`), `Serif` (`serif`), `Monospace` (`monospace`), `Custom font file (.ttf/.otf)` (`custom`), or `TIDAL original (Nationale)` (`tidal`).
 - `customFontPath` (*Custom font file path*, default: `""`) — Optional readable path to a `.ttf` or `.otf` file when `fontFamily` is `custom` (for example `/sdcard/Download/Inter.ttf`).
 - `preserveMonospace` (*Preserve monospace font*, default: `true`) — Keeps monospace styling intact for technical specs, timers, and code-style labels when switching to another font.
 
